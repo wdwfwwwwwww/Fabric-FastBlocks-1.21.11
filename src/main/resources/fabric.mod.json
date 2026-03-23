@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "fastblocks",
+	"version": "${version}",
+	"name": "Fast Blocks",
+	"description": "This mod allows you to place blocks really quickly!",
+	"authors": [
+		"NLPixel"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@NLPixel_Shorts",
+		"sources": " "
+	},
+	"license": "MIT",
+	"icon": "assets/fastblocks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-datagen": [
+			"net.nlpixel.fastblocks.FastBlocksDataGenerator"
+		],
+      "client": [
+        "net.nlpixel.fastblocks.FastBlocksClient"
+        ]
+	},
+	"mixins": [
+		"fastblocks.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

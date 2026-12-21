@@ -14,6 +14,7 @@ public class FastBlocksClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        FastBlocks.load();
         toggleKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "Fast Block Placement",
                 InputUtil.Type.KEYSYM,
